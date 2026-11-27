@@ -1,7 +1,8 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,50:6A5ACD,100:092E20&height=220&section=header&text=Hi%2C%20I'm%20Gitesh%20Shewale&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20%7C%20Django%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=700&lines=Python+Developer+%F0%9F%90%8D;Django+%26+REST+API+Builder+%F0%9F%94%A7;Full+Stack+Web+Developer+%F0%9F%8C%90;CS+Graduate+%40+K.T.H.M.+College+%F0%9F%8E%93;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG" />
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,50:6A5ACD,100:092E20&height=220&section=header&text=Hi%2C%20I'm%20Gitesh%20Shewale&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20%7C%20Python%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=20" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=750&lines=Java+Developer+%E2%98%95;Python+Developer+%F0%9F%90%8D;Spring+Boot+%26+Django+Developer+%F0%9F%94%A7;REST+API+%26+Full+Stack+Developer+%F0%9F%8C%90;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG"/>
 
 <br/>
 
@@ -22,33 +23,36 @@
 ```python
 class GiteshShewale:
     def __init__(self):
-        self.name        = "Gitesh Shewale"
-        self.role        = ["Python Developer", "Django Developer", "Full Stack Developer"]
-        self.education   = "B.Sc. Computer Science @ K.T.H.M. College, Nashik (2022–2025)"
-        self.location    = "Pune, India 📍"
-        self.languages   = ["English", "Hindi", "Marathi"]
-        self.currently   = "Building full-stack web apps with Django, DRF & React"
+        self.name = "Gitesh Shewale"
+        self.role = [
+            "Java Developer",
+            "Python Developer",
+            "Full Stack Developer"
+        ]
+        self.education = "B.Sc. Computer Science (2025)"
+        self.location = "Pune, India"
+        self.languages = ["English", "Hindi", "Marathi"]
+
+        self.backend = [
+            "Java", "Spring Boot", "Spring Security",
+            "Python", "Django", "Django REST Framework"
+        ]
+
+        self.frontend = ["React.js", "JavaScript", "HTML", "CSS"]
+        self.databases = ["MySQL", "PostgreSQL", "MongoDB"]
 
     def say_hi(self):
-        print("Thanks for dropping by — let's build something great together 🚀")
+        print("Let's build something great together!")
 
 
 GiteshShewale().say_hi()
 ```
 
-<table>
-<tr>
-<td>
-
-🔭 Currently building full-stack web applications with Django REST Framework & React
-🌱 Always learning backend architecture, database optimisation, and clean code
-💡 Passionate about turning real-world problems into clean, functional software
-🤝 Open to internships, freelance projects, and collaborations
-⚡ Fun fact — I speak 3 languages, and code in a few more!
-
-</td>
-</tr>
-</table>
+- 🔭 Building full-stack applications using Java, Spring Boot, Python and Django.
+- 🌱 Learning backend development, REST APIs, database management and system design.
+- 💡 Interested in building scalable and real-world software applications.
+- ⚡ Experienced with frontend and backend development.
+- 🤝 Open to Java Developer, Python Developer and Full Stack Developer opportunities.
 
 <br/>
 
@@ -56,15 +60,33 @@ GiteshShewale().say_hi()
 
 <div align="center">
 
-**Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,php,mysql&theme=dark" />
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,php&theme=dark"/>
 
 <br/><br/>
 
-**Frameworks, Databases & Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=django,react,bootstrap,mongodb,postgresql,redis,git,github,vscode,oracle&theme=dark" />
+**Backend Frameworks**
+
+<img src="https://skillicons.dev/icons?i=spring,django,hibernate&theme=dark"/>
+
+<br/><br/>
+
+**Frontend Development**
+
+<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind&theme=dark"/>
+
+<br/><br/>
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,oracle&theme=dark"/>
+
+<br/><br/>
+
+**Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman&theme=dark"/>
 
 </div>
 
@@ -76,62 +98,112 @@ GiteshShewale().say_hi()
 <tr>
 <td width="50%" valign="top">
 
+### 💰 Daily Collection Management System
+
+**Java · Spring Boot · React.js · MySQL · Cloudinary**
+
+Finance-domain full-stack application for managing customers, loan collections and EMI payments.
+
+- Spring Boot REST API development
+- Customer and loan management
+- EMI and collection tracking
+- Spring Security authentication
+- Role-Based Access Control (RBAC)
+- Cloudinary document storage
+- Responsive React dashboard
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Unified Scholarship System
+
+**Java · Spring Boot · React.js · MySQL · Hibernate/JPA**
+
+Full-stack scholarship management application.
+
+- Java-based backend development
+- Spring Boot REST APIs
+- React.js frontend
+- MySQL database integration
+- Hibernate/JPA entity relationships
+- JWT authentication
+- One-to-Many relationships
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
 ### 🎓 Education Hub
-**Django REST Framework · React · PostgreSQL · JWT**
 
-Full-stack ed-tech platform with an API-only Django backend and a React + Vite + Tailwind frontend.
+**Python · Django REST Framework · React · PostgreSQL**
 
-- JWT-based auth (access/refresh) with a dedicated teacher signup flow
-- REST endpoints for courses, exam categories, job listings & resources
-- Syllabus processor with OCR topic extraction + OpenAI-powered study-plan generation
-- Relational schema in PostgreSQL, Axios service layer on the frontend
+Full-stack educational platform with API-based backend and React frontend.
 
-<a href="https://github.com/Giteshshewale/Education-Hub"><img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
+- JWT-based authentication
+- Teacher registration flow
+- Course and exam management
+- Job listings and learning resources
+- OCR-based syllabus processing
+- AI-powered study-plan generation
+- PostgreSQL database integration
+
+<a href="https://github.com/Giteshshewale/Education-Hub"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 👨‍💼 Employee Management System
-**Django · MySQL · Bootstrap 5**
 
-Full-stack HR platform covering the entire employee lifecycle, not just a records app.
+**Python · Django · MySQL · Bootstrap 5**
 
-- Role-based access control (Admin/HR/Employee) enforced on every view
-- Full CRUD for employees, departments, attendance, leave & salary
-- Search, multi-field filtering, pagination, CSV/Excel/PDF export
-- Email + in-app notifications, dashboard stat cards, Django admin panel
+Full-stack employee management application.
 
-<a href="https://github.com/Giteshshewale/Employee--Management-System-EMS-"><img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
+- Role-based access control
+- Admin, HR and Employee modules
+- Employee and department management
+- Attendance, leave and salary management
+- Search, filtering and pagination
+- CSV, Excel and PDF exports
+- Dashboard and notifications
+
+<a href="https://github.com/Giteshshewale/Employee--Management-System-EMS-"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### 🏋️ Gym Member Management System
+
 **PHP · MySQL · Bootstrap**
 
-Web app to manage gym memberships and automate member record tracking.
+Web application for managing gym memberships and member records.
 
-- Complete CRUD for member data
-- Clean, responsive UI with Bootstrap
-- Replaced paper-based tracking with a relational MySQL backend
+- Complete CRUD operations
+- Member record management
+- Responsive Bootstrap UI
+- MySQL database integration
 
-<a href="https://github.com/Giteshshewale/Gym-Management-System"><img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Giteshshewale/Gym-Management-System"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 💍 EliteMatch Matrimonial Platform
+
 **PHP · MySQL · Bootstrap**
 
-Matrimonial web platform for profile discovery and matchmaking.
+Matrimonial platform for profile discovery and matchmaking.
 
-- Profile creation, browsing, and matching
-- Responsive front-end with Bootstrap
-- Structured SQL backend for user data
+- User profile creation
+- Profile browsing and matching
+- Responsive frontend
+- MySQL database integration
 
-<a href="https://github.com/Giteshshewale/EliteMatch-Matrimonial-main"><img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Giteshshewale/EliteMatch-Matrimonial-main"><img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
@@ -139,20 +211,43 @@ Matrimonial web platform for profile discovery and matchmaking.
 
 <br/>
 
+## 💻 Core Competencies
+
+| Area | Technologies & Skills |
+|---|---|
+| Programming Languages | Java, Python, JavaScript, PHP |
+| Java Backend | Core Java, OOP, Spring Boot, Spring Security, Hibernate, JPA |
+| Python Backend | Django, Django REST Framework |
+| API Development | REST APIs, JSON, JWT Authentication |
+| Frontend | React.js, HTML5, CSS3, Bootstrap, Tailwind CSS |
+| Databases | MySQL, PostgreSQL, MongoDB, Oracle SQL |
+| Security | JWT, Authentication, Authorization, RBAC |
+| Development Concepts | OOP, MVC, MVT, CRUD, Data Structures |
+| Tools | Git, GitHub, VS Code, IntelliJ IDEA, Postman |
+
+<br/>
+
 ## 📊 GitHub Stats
 
 <div align="center">
+
 <img src="https://github-readme-stats.vercel.app/api?username=Giteshshewale&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170"/>
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giteshshewale&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
+
 <br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Giteshshewale&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Giteshshewale&theme=tokyonight&hide_border=true"/>
+
 <br/>
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Giteshshewale&theme=tokyo-night&hide_border=true&area=true" width="98%"/>
+
 </div>
 
 <br/>
 
-## 🏆 Trophies
+## 🏆 GitHub Trophies
 
 <div align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=Giteshshewale&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10"/>
@@ -160,27 +255,13 @@ Matrimonial web platform for profile discovery and matchmaking.
 
 <br/>
 
-## 💡 Core Competencies
-
-| Area | Skills |
-|---|---|
-| 🔧 Backend Development | Django, Django REST Framework, REST APIs, PHP, Python |
-| 🗄️ Database Management | MySQL, PostgreSQL, MongoDB, Oracle SQL, CRUD, Schema Design |
-| 🔐 Authentication & Security | JWT, bcrypt, OAuth (GitHub), Session Management, Role-Based Access Control |
-| 🎨 Frontend | React, HTML5, CSS3, JavaScript, Bootstrap, Tailwind CSS, Responsive Design |
-| ⚡ Performance | Redis Caching |
-| 🧠 Concepts | OOP, Data Structures, Authentication, MVC/MVT |
-| 🛠️ Dev Tools | Git, GitHub, VS Code, Google Colab |
-
-<br/>
-
 ## 📚 Education
 
 | Program | Institution | Duration |
 |---|---|---|
-| 🎓 B.Sc. Computer Science | K.T.H.M. College, Nashik | 2022 – 2025 |
-| 📘 HSC | K.A.M.V.P. Pimplaner | 2020 – 2022 |
-| 📗 SSC | Adarsh Madhyamik Vidyalay, Umbhare | 2019 – 2020 |
+| B.Sc. Computer Science | K.T.H.M. College, Nashik | 2022 – 2025 |
+| HSC | K.A.M.V.P. Pimplaner | 2020 – 2022 |
+| SSC | Adarsh Madhyamik Vidyalay, Umbhare | 2019 – 2020 |
 
 <br/>
 
@@ -188,7 +269,7 @@ Matrimonial web platform for profile discovery and matchmaking.
 
 ## 💬 Let's Connect
 
-Open to internships, freelance work, and exciting collaborations.
+**Open to Java Developer, Python Developer and Full Stack Developer opportunities.**
 
 <a href="https://www.linkedin.com/in/gitesh-shewale-199079330/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:giteshshewale2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -200,4 +281,5 @@ Open to internships, freelance work, and exciting collaborations.
 *"Code is like humor. When you have to explain it, it's bad." — Cory House*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:092E20,50:6A5ACD,100:3776AB&height=120&section=footer&animation=fadeIn" width="100%"/>
+
 </div>
