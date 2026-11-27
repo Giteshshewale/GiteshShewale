@@ -2,7 +2,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,50:6A5ACD,100:092E20&height=220&section=header&text=Hi%2C%20I'm%20Gitesh%20Shewale&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20%7C%20Python%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=750&lines=Java+Developer+%E2%98%95;Python+Developer+%F0%9F%90%8D;Spring+Boot+%26+Django+Developer+%F0%9F%94%A7;REST+API+%26+Full+Stack+Developer+%F0%9F%8C%90;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=750&lines=Java+Developer+%E2%98%95;Python+Developer+%F0%9F%90%8D;Spring+Boot+%26+Django+Developer+%F0%9F%94%A7;REST+API+%26+Full+Stack+Developer+%F0%9F%8C%90;M.Sc.+Computer+Science+Student+%F0%9F%8E%93;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Typing SVG"/>
 
 <br/>
 
@@ -29,8 +29,14 @@ class GiteshShewale:
             "Python Developer",
             "Full Stack Developer"
         ]
-        self.education = "B.Sc. Computer Science (2025)"
+
+        self.education = [
+            "M.Sc. Computer Science - Pursuing",
+            "B.Sc. Computer Science - 2025"
+        ]
+
         self.location = "Pune, India"
+
         self.languages = ["English", "Hindi", "Marathi"]
 
         self.backend = [
@@ -39,6 +45,7 @@ class GiteshShewale:
         ]
 
         self.frontend = ["React.js", "JavaScript", "HTML", "CSS"]
+
         self.databases = ["MySQL", "PostgreSQL", "MongoDB"]
 
     def say_hi(self):
@@ -49,9 +56,9 @@ GiteshShewale().say_hi()
 ```
 
 - 🔭 Building full-stack applications using Java, Spring Boot, Python and Django.
-- 🌱 Learning backend development, REST APIs, database management and system design.
-- 💡 Interested in building scalable and real-world software applications.
-- ⚡ Experienced with frontend and backend development.
+- 🌱 Pursuing Master's in Computer Science at Nowrosjee Wadia College, Pune.
+- 💡 Interested in backend development, REST APIs and database management.
+- ⚡ Passionate about building real-world software applications.
 - 🤝 Open to Java Developer, Python Developer and Full Stack Developer opportunities.
 
 <br/>
@@ -255,13 +262,14 @@ Matrimonial platform for profile discovery and matchmaking.
 
 <br/>
 
-## 📚 Education
+## 🎓 Education & Academic Performance
 
-| Program | Institution | Duration |
-|---|---|---|
-| B.Sc. Computer Science | K.T.H.M. College, Nashik | 2022 – 2025 |
-| HSC | K.A.M.V.P. Pimplaner | 2020 – 2022 |
-| SSC | Adarsh Madhyamik Vidyalay, Umbhare | 2019 – 2020 |
+| Qualification | Institution | Year | Percentage |
+|---|---|---|---|
+| M.Sc. Computer Science | Nowrosjee Wadia College, Pune | Pursuing (Expected 2027) | First Year: 77.5% |
+| B.Sc. Computer Science | K.T.H.M. College, Nashik | 2022 – 2025 | 76.52% |
+| HSC | K.A.M.V.P. Pimplaner | 2020 – 2022 | 83.83% |
+| SSC | Adarsh Madhyamik Vidyalay, Umbhare | 2019 – 2020 | 89.20% |
 
 <br/>
 
